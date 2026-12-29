@@ -1,0 +1,11 @@
+Click Demo. (c) 2026 Anvol, Inc.
+
+Free files (clickdemo.js, invoices.js, invoices.html): use them on any site, yours or a client's,
+commercial or not. Please leave the "Made with Click Demo" link in place. It is what pays for the
+free file. Nothing technical stops you from deleting it; we ask you not to.
+
+Paid files (everything else you got after paying): one payment covers every project you or your
+client work on, with no badge. Edit them as you like. Do not sell or publish them as a demo tool,
+template or library of your own.
+
+No warranty. The made-up companies and people in the samples are not real.
