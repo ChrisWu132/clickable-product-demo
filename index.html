@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Clickable product demo: try it</title>
+<meta name="description" content="A clickable product demo for your landing page, from one script and one file of steps. Press what is ringed, or just watch.">
+<link rel="icon" href="data:,">
+<style>
+:root{color-scheme:light}
+body{margin:0;padding:32px 16px 48px;background:#f4f4f2;color:#1f1e1b;font:17px/1.5 ui-sans-serif,system-ui,sans-serif}
+main{max-width:900px;margin:0 auto}
+h1{margin:0;font-size:clamp(26px,4vw,36px);line-height:1.15;font-weight:600;letter-spacing:-.02em;text-wrap:balance}
+p{margin:8px 0 24px;color:#5b5850}
+.links{margin:24px 0 0}
+a{color:#22664f;text-underline-offset:3px}
+</style>
+<main>
+  <h1>Let visitors click through your product before they sign up</h1>
+  <p>Press what is ringed, or just watch.</p>
+  <div id="demo"><p>This demo needs JavaScript.</p></div>
+  <p class="links"><a href="https://github.com/ChrisWu132/clickable-product-demo">Get the free files on GitHub</a>. <a href="https://anvolworks.com/kits/click-demo/?ref=github-clickable-product-demo&amp;from=github">What $29 adds</a>.</p>
+</main>
+<script src="clickdemo.js"></script>
+<script src="invoices.js"></script>
+<script>
+  // The sample ends with a placeholder link. Here it goes to the files.
+  invoiceDemo.steps.at(-1).cta = { label: "Get the files", href: "https://github.com/ChrisWu132/clickable-product-demo" };
+  ClickDemo("#demo", invoiceDemo);
+</script>
+</html>

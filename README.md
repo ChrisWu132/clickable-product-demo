@@ -2,6 +2,8 @@
 
 Visitors click through your product before they sign up. One script, one file of steps, on your own page.
 
+**[Try the live demo](https://chriswu132.github.io/clickable-product-demo/)**, nothing to install.
+
 - **What it is:** an interactive product demo player in plain JavaScript. It plays by itself until a visitor takes over. An alternative to Storylane, Arcade and Supademo if you build your site with code or a coding agent.
 - **Free here:** the player, for as many demos as you like, and one sample. It shows a small "Made with Click Demo" link.
 - **Install:** copy `clickdemo.js` and a demo file next to your page, then add three script tags. No build step, no account.
@@ -10,7 +12,7 @@ Visitors click through your product before they sign up. One script, one file of
 
 ![The sample demo playing by itself: a new invoice is filled in and sent](docs/demo.gif)
 
-This is `invoices.html` from this repository, recorded in a browser.
+This is the sample in this repository, recorded in a browser.
 
 ## Try it
 
