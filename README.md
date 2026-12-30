@@ -5,7 +5,7 @@ Visitors click through your product before they sign up. One script, one file of
 **[Try the live demo](https://chriswu132.github.io/clickable-product-demo/)**, nothing to install.
 
 - **What it is:** an interactive product demo player in plain JavaScript. It plays by itself until a visitor takes over. An alternative to Storylane, Arcade and Supademo if you build your site with code or a coding agent.
-- **Free here:** the player, for as many demos as you like, and one sample. It shows a small "Made with Click Demo" link.
+- **Free here, open source (MIT):** the player, for as many demos as you like, and one sample. It shows a small "Made with Click Demo" link.
 - **Install:** copy `clickdemo.js` and a demo file next to your page, then add three script tags. No build step, no account.
 - **Paid, $29 once:** no link, MP4 and GIF made from the same demo file, a check that presses every step at computer and phone widths, and two more samples (phone app, support inbox).
 - **Where:** https://anvolworks.com/kits/click-demo/?ref=github-clickable-product-demo&from=github
@@ -68,7 +68,7 @@ The screens are HTML, so the text stays sharp and the layout rearranges on a pho
 
 | | This | [Clicktour](https://github.com/Mohammed-H-Faruki/clicktour) | [Supademo](https://supademo.com/pricing) |
 |---|---|---|---|
-| Price | $0, or $29 once | $0, open source (MIT) | $0, or $50 a month for one creator ($38 if you pay for a year) |
+| Price | $0, open source (MIT), or $29 once | $0, open source (MIT) | $0, or $50 a month for one creator ($38 if you pay for a year) |
 | How you make a demo | You or your coding agent write the screens in HTML | A Chrome extension records your clicks | You record your app |
 | Mark on the demo | A link on the free one, none for $29 | None | A watermark on the free plan |
 | On your page | A script in the page. It rearranges on a phone | One HTML file, in a frame | Embedded from Supademo |
@@ -89,6 +89,8 @@ Read on Supademo's price page and Clicktour's readme on December 28, 2026. We ma
 
 ## License
 
-You may use the free files on any site, yours or a client's, commercial or not. Please leave the "Made with Click Demo" link in place. It is what pays for the free file. This is not an open source license: see [LICENSE.txt](LICENSE.txt).
+MIT, see [LICENSE.txt](LICENSE.txt). It covers everything in this repository: use it, change it, ship it in commercial work. Please leave the "Made with Click Demo" link in place, because it is what pays for the free player. That is a request, not a condition.
+
+The $29 files (the player without the link, the video export, the check and two more samples) are not in this repository and are not MIT.
 
 Made by Anvol, Inc. Questions: open an issue, or chris@anvol.dev.

@@ -1,5 +1,5 @@
 /* Click Demo 1.0: a clickable product demo from one file. No dependencies, no network calls.
-   (c) 2026 Anvol, Inc. Terms in LICENSE.txt. */
+   (c) 2026 Anvol, Inc. MIT license, see LICENSE.txt. */
 (function (g) {
   "use strict";
   const PRO = false;

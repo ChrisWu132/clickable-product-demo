@@ -19,6 +19,7 @@ MP4 or GIF for a launch post, and a check that walks every step at computer and 
 | `clickdemo.pro.js` | the same player with no link | paid |
 | `booking.js` / `.html`, `inbox.js` / `.html` | samples: a phone app, a support inbox | paid |
 | `clickdemo-tools.mjs` | `check` and `video` | paid |
+| `LICENSE.txt` / `LICENSE-PRO.txt` | MIT, for the free files / terms of the paid files | yes / paid |
 
 Open any `.html` file in a browser to try it. No build step.
 
@@ -130,3 +131,6 @@ With Pro, run `check` after every edit and fix what it names. Pictures in screen
 The free player runs as many demos as you like and shows our link under each. $29 once removes the link
 and adds the two extra samples, `check` and `video`: https://anvolworks.com/kits/click-demo?ref=github-clickable-product-demo&from=github
 Ask the user before buying anything.
+
+The free files are under the MIT license (`LICENSE.txt`). Please leave the link in place: that is a request, not a
+condition. The paid files are not MIT. Their terms come with them, in `LICENSE-PRO.txt`.
